@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Vwc&fontSize=80&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20FiveM%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Vwc"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Vwc&fontSize=80&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20FiveM%20and%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Vwc"/>
 
 <a href="https://github.com/VwcDev">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=680&lines=FiveM+%E2%80%A2+QBCore+%E2%80%A2+Lua+Systems+Developer;Full-Stack+Web+%E2%80%A2+Backend+%E2%80%A2+Automation;3D+%26+Game+Development+Enthusiast;Creator+on+YouTube+%E2%80%94+%40vwcdev;Based+in+Amman+%F0%9F%87%AF%F0%9F%87%B4+%E2%80%94+working+worldwide" alt="Typing SVG"/>
