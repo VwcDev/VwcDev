@@ -30,6 +30,20 @@
 | :--- | :--- |
 | **[fivem-server-tools](https://github.com/VwcDev/fivem-server-tools)** <br/><sub>Batch · Windows</sub> | Auto-restart launcher with crash protection, FXServer artifact updater (official Cfx API), MySQL/MariaDB backups with retention, and a **qb / qbx / standalone** resource generator. |
 | **[windows-toolbox](https://github.com/VwcDev/windows-toolbox)** <br/><sub>CMD · Windows</sub> | Everyday fixes in plain `.cmd`: deep temp cleanup, full network reset, find/kill whatever holds a port, one-screen specs, winget dev-machine setup. |
+| **[fivem-resource-audit](https://github.com/VwcDev/fivem-resource-audit)** <br/><sub>CMD · FiveM</sub> | Checks a server before start: missing manifests, duplicate resources, broken `ensure` lines, missing dependencies, oversized streams. |
+
+### Small tools
+
+One problem, one script. Plain `.cmd`, no installs, each with its own repo and README.
+
+| | |
+| :--- | :--- |
+| **FiveM** | [fivem-resource-audit](https://github.com/VwcDev/fivem-resource-audit) · [fivem-log-scan](https://github.com/VwcDev/fivem-log-scan) · [fivem-cache-clear](https://github.com/VwcDev/fivem-cache-clear) |
+| **System** | [system-repair](https://github.com/VwcDev/system-repair) · [winupdate-fix](https://github.com/VwcDev/winupdate-fix) · [driver-backup](https://github.com/VwcDev/driver-backup) · [disk-health](https://github.com/VwcDev/disk-health) · [battery-report](https://github.com/VwcDev/battery-report) · [startup-audit](https://github.com/VwcDev/startup-audit) · [power-mode](https://github.com/VwcDev/power-mode) · [shutdown-timer](https://github.com/VwcDev/shutdown-timer) · [path-doctor](https://github.com/VwcDev/path-doctor) · [installed-apps](https://github.com/VwcDev/installed-apps) · [crash-history](https://github.com/VwcDev/crash-history) |
+| **Network** | [dns-switch](https://github.com/VwcDev/dns-switch) · [ping-monitor](https://github.com/VwcDev/ping-monitor) · [net-info](https://github.com/VwcDev/net-info) · [firewall-port](https://github.com/VwcDev/firewall-port) · [hosts-blocker](https://github.com/VwcDev/hosts-blocker) · [wifi-passwords](https://github.com/VwcDev/wifi-passwords) · [port-check](https://github.com/VwcDev/port-check) · [cert-check](https://github.com/VwcDev/cert-check) · [url-check](https://github.com/VwcDev/url-check) |
+| **Files** | [folder-backup](https://github.com/VwcDev/folder-backup) · [duplicate-finder](https://github.com/VwcDev/duplicate-finder) · [bulk-rename](https://github.com/VwcDev/bulk-rename) · [downloads-organizer](https://github.com/VwcDev/downloads-organizer) · [space-hogs](https://github.com/VwcDev/space-hogs) · [empty-folders](https://github.com/VwcDev/empty-folders) · [hash-check](https://github.com/VwcDev/hash-check) · [folder-diff](https://github.com/VwcDev/folder-diff) · [zip-each](https://github.com/VwcDev/zip-each) |
+| **Dev** | [git-tidy](https://github.com/VwcDev/git-tidy) · [secret-scan](https://github.com/VwcDev/secret-scan) · [project-init](https://github.com/VwcDev/project-init) · [node-modules-cleaner](https://github.com/VwcDev/node-modules-cleaner) · [keepalive](https://github.com/VwcDev/keepalive) · [ssh-setup](https://github.com/VwcDev/ssh-setup) |
+| **Media** | [ffmpeg-batch](https://github.com/VwcDev/ffmpeg-batch) · [image-resize](https://github.com/VwcDev/image-resize) |
 
 ### Built on the work of
 
